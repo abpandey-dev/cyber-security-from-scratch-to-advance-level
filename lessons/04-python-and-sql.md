@@ -1,0 +1,76 @@
+# Lesson 4: Python and SQL for Security
+
+**Level:** Beginner | **Goal:** Turn raw logs into answers.
+
+Security teams have far more logs than people can read. Python parses them and SQL finds patterns.
+
+```mermaid
+flowchart LR
+    R[Raw log line] --> P[Parse with Python]
+    P --> T[Table]
+    T --> Q[SQL query]
+    Q --> A{Suspicious?}
+    A -->|Yes| I[Investigate]
+    A -->|No| D[Keep for history]
+```
+
+## Parse a log line
+
+```python
+import re
+
+line = "Dec 28 10:15:02 web1 sshd[811]: Failed password for root from 203.0.113.9 port 50122 ssh2"
+pattern = r"Failed password for (?:invalid user )?(?P<user>\S+) from (?P<ip>\S+)"
+
+match = re.search(pattern, line)
+if match:
+    print(match["user"], match["ip"])  # root 203.0.113.9
+```
+
+## Find repeated failures
+
+```sql
+SELECT src_ip, COUNT(*) AS failures, COUNT(DISTINCT username) AS users_tried
+FROM auth_events
+WHERE outcome = 'failure'
+GROUP BY src_ip
+HAVING COUNT(*) >= 10
+ORDER BY failures DESC;
+```
+
+Read the shape of the result:
+
+| Failures | Users tried | Likely pattern |
+|---|---|---|
+| Many | One | **Brute force:** many passwords, one account |
+| Many | Many | **Password spray:** a few common passwords, many accounts |
+| Few | One | Probably a person who forgot their password |
+
+These are clues, not proof. A broken script with an old password can look like brute force.
+
+## If you come from data or QA
+
+| You already do | Security version |
+|---|---|
+| Reconcile source and target | Check that no logs were lost |
+| Find anomalies | Find suspicious behaviour |
+| Write test cases | Test detection rules |
+| Handle NULLs and duplicates | Stop bad logs from hiding attacks |
+
+## Hands-on
+
+Extend the Python example to read a file and count failures per IP with `collections.Counter`. Then start [Project 1](../projects/01-login-attack-detector/README.md).
+
+## Check yourself
+
+1. One IP fails once against each of 300 accounts. Which pattern is it?
+2. Why might a "10 failures per account" rule miss it?
+
+<details><summary>Show answers</summary>
+
+1. Password spray.
+2. Each account has only one failure, so none reaches the limit. Count distinct accounts per IP instead.
+
+</details>
+
+**Next:** [Lesson 5: Cryptography](05-cryptography.md)
