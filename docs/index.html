@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; worker-src 'self'; img-src data:; base-uri 'none'; form-action 'none'">
+<title>Log Investigation Lab</title>
+<meta name="description" content="Practise finding cyber attacks in sample logs with SQL or Python. Free, in your browser.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Ccircle cx='7' cy='7' r='4.5' fill='none' stroke='%23c2410c' stroke-width='2'/%3E%3Cpath d='M10.5 10.5 15 15' stroke='%23c2410c' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div>
+    <h1>Log Investigation Lab</h1>
+    <p>Find the attack in the logs with SQL or Python. Everything runs in your browser.</p>
+  </div>
+  <a href="https://github.com/abpandey-dev/cyber-security-from-scratch-to-advance-level">Back to the lessons</a>
+</header>
+
+<div class="layout">
+  <nav aria-label="Cases">
+    <p id="progress"></p>
+    <label for="case-select" class="only-small">Case</label>
+    <select id="case-select" class="only-small"></select>
+    <ol id="case-list"></ol>
+  </nav>
+
+  <main>
+    <section aria-labelledby="case-title">
+      <p id="case-level"></p>
+      <h2 id="case-title"></h2>
+      <p id="case-story"></p>
+      <p id="case-task"></p>
+      <p class="quiet">Return: <code id="case-columns"></code> <span aria-hidden="true">|</span> <a id="case-lesson">Read the lesson</a></p>
+    </section>
+
+    <details id="logs">
+      <summary>See the log tables</summary>
+      <div class="tabs" id="table-tabs" role="group" aria-label="Log table"></div>
+      <p class="quiet" id="table-note"></p>
+      <div class="scroll" id="table-sample" tabindex="0" role="region" aria-label="Sample rows"></div>
+    </details>
+
+    <section aria-label="Your code">
+      <div class="bar">
+        <div class="tabs" role="group" aria-label="Language">
+          <button type="button" id="use-sql" aria-pressed="true">SQL</button>
+          <button type="button" id="use-python" aria-pressed="false">Python</button>
+        </div>
+        <button type="button" id="reset" class="plain">Reset code</button>
+      </div>
+      <label for="editor" id="editor-help" class="quiet"></label>
+      <textarea id="editor" rows="9" spellcheck="false" autocapitalize="off" autocomplete="off"></textarea>
+      <div class="actions">
+        <button type="button" id="check" class="main">Check answer</button>
+        <button type="button" id="run">Run</button>
+        <button type="button" id="hint" class="plain">Show hint</button>
+        <button type="button" id="solution" class="plain">Show solution</button>
+      </div>
+    </section>
+
+    <p id="hint-text" class="note" hidden></p>
+    <div id="solution-box" class="note" hidden><pre id="solution-text" tabindex="0"></pre></div>
+
+    <section aria-label="Result">
+      <div id="status" role="status" aria-live="polite"></div>
+      <button type="button" id="next" class="main" hidden>Next case</button>
+      <pre id="printed" tabindex="0" hidden></pre>
+      <p id="result-note" class="quiet"></p>
+      <div class="scroll" id="result" tabindex="0" role="region" aria-label="Returned rows"></div>
+    </section>
+  </main>
+</div>
+<noscript><p>This lab needs JavaScript.</p></noscript>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
