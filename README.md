@@ -6,6 +6,10 @@ A free, topic-wise path from zero knowledge to job-ready, with simple lessons, d
 
 Topics were checked against [five leading courses](COURSE-COMPARISON.md): Google, ISC2 CC, CompTIA Security+, SANS SEC401 and CEH.
 
+## Practice lab
+
+**[Open the Log Investigation Lab](https://abpandey-dev.github.io/cyber-security-from-scratch-to-advance-level/)**: find attacks in sample logs with SQL or Python. There are 10 cases, from counting failed logins to finding malware that calls home on a timer. It is free, runs in your browser and checks your answers.
+
 ## Roadmap
 
 ```mermaid
