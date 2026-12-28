@@ -2,7 +2,9 @@
 
 A free, topic-wise path from zero knowledge to job-ready, with simple lessons, diagrams, practical projects and interview questions.
 
-**18 lessons | 7 projects | 66 interview questions**
+**27 lessons | 162 practice questions | 7 projects | 66 interview questions**
+
+Topics were checked against [five leading courses](COURSE-COMPARISON.md): Google, ISC2 CC, CompTIA Security+, SANS SEC401 and CEH.
 
 ## Roadmap
 
@@ -11,7 +13,8 @@ flowchart LR
     A["Stage 1: Foundations<br/>Lessons 1-5"] --> B["Stage 2: Core security<br/>Lessons 6-9"]
     B --> C["Stage 3: Defence<br/>Lessons 10-13"]
     C --> D["Stage 4: Advanced<br/>Lessons 14-17"]
-    D --> E["Stage 5: Job-ready<br/>Lesson 18, projects, interviews"]
+    D --> E["Stage 5: Complete the picture<br/>Lessons 19-27"]
+    E --> F["Stage 6: Job-ready<br/>Lesson 18, projects, interviews"]
 ```
 
 ## Lessons
@@ -39,7 +42,17 @@ flowchart LR
 | 15 | [DevSecOps and supply chain](lessons/15-devsecops-and-supply-chain.md) | Secure how software is built |
 | 16 | [AI security](lessons/16-ai-security.md) | Test AI applications |
 | 17 | [Governance, risk and compliance](lessons/17-governance-risk-compliance.md) | Explain risk to a business |
-| **Stage 5** | **Career** | |
+| **Stage 5** | **Complete the picture** | |
+| 19 | [Network design and attacks](lessons/19-network-design-and-attacks.md) | Read subnets and separate networks |
+| 20 | [Wireless, mobile and macOS](lessons/20-wireless-mobile-macos.md) | Protect Wi-Fi, phones and Macs |
+| 21 | [IoT and industrial security](lessons/21-iot-and-ot-security.md) | Protect physical systems safely |
+| 22 | [Data protection, privacy and PKI](lessons/22-data-protection-and-privacy.md) | Classify, hide and delete data |
+| 23 | [Business continuity](lessons/23-business-continuity.md) | Plan backups and recovery |
+| 24 | [People, physical security and ethics](lessons/24-people-physical-and-ethics.md) | Stop social engineering |
+| 25 | [Threat intelligence, OSINT and malware](lessons/25-threat-intel-osint-malware.md) | Turn information into action |
+| 26 | [Assets, change and risk](lessons/26-assets-change-and-risk.md) | Calculate risk and manage change |
+| 27 | [Software and API weaknesses](lessons/27-software-and-api-weaknesses.md) | Find deeper software flaws |
+| **Stage 6** | **Career (do this last)** | |
 | 18 | [Becoming job-ready](lessons/18-becoming-job-ready.md) | Choose a role and prepare |
 
 ## Projects
@@ -64,7 +77,9 @@ Project 1 includes finished code. Projects 2 to 7 are step-by-step guides for yo
 
 ```mermaid
 flowchart LR
-    R[Read one lesson] --> H[Do the hands-on task] --> Q[Answer the questions] --> W[Write what you learned] --> R
+    R[Read one lesson] --> H[Do the hands-on task] --> Q[Practice: easy, medium, hard] --> S{5 or 6 correct?}
+    S -->|Yes| N[Next lesson]
+    S -->|No| R
 ```
 
 At 8 to 10 hours a week, plan for roughly 9 to 12 months. These lessons are the map. Labs, projects and repetition build the skill, and no course can guarantee a job.
