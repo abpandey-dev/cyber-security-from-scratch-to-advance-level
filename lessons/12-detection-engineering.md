@@ -85,6 +85,8 @@ Add a new detection to Project 1: a user who logs in successfully from two or mo
 
 ## Practice
 
+**Write real queries:** open the [Log Investigation Lab](https://abpandey-dev.github.io/cyber-security-from-scratch-to-advance-level/) and find attacks in sample logs with SQL or Python.
+
 Finish the lesson first, then answer without looking back. Open each answer only after you have tried.
 
 ### Easy

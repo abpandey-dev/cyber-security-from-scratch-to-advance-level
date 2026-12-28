@@ -75,6 +75,8 @@ Extend the Python example to read a file and count failures per IP with `collect
 
 ## Practice
 
+**Write real queries:** open the [Log Investigation Lab](https://abpandey-dev.github.io/cyber-security-from-scratch-to-advance-level/) and find attacks in sample logs with SQL or Python.
+
 Finish the lesson first, then answer without looking back. Open each answer only after you have tried.
 
 ### Easy
