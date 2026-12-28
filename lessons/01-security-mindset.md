@@ -66,4 +66,64 @@ Pick an app you use daily. Write down one asset, one threat, one vulnerability a
 
 </details>
 
+## Practice
+
+Finish the lesson first, then answer without looking back. Open each answer only after you have tried.
+
+### Easy
+
+**1.** A colleague reads payroll files that they should not see. Which CIA goal is broken?
+
+<details><summary>Show answer</summary>
+
+Confidentiality.
+
+</details>
+
+**2.** Label each one as a threat, vulnerability or control: a criminal group, a weak password, MFA.
+
+<details><summary>Show answer</summary>
+
+Threat, vulnerability, control.
+
+</details>
+
+### Medium
+
+**3.** A fire destroys the only server that holds the orders database. Which goal is broken, and which control would have helped?
+
+<details><summary>Show answer</summary>
+
+Availability. A tested off-site backup or a second site would have helped.
+
+</details>
+
+**4.** System A has a severe bug but no network access. System B has a medium bug and is open to the internet. Which would you usually look at first?
+
+<details><summary>Show answer</summary>
+
+Usually B, because attackers can reach it. Confirm with asset value and whether the bug is being exploited.
+
+</details>
+
+### Hard
+
+**5.** A company buys an expensive firewall and says it is now secure. Use two principles to explain the problem.
+
+<details><summary>Show answer</summary>
+
+Defence in depth: one control can fail. Assume breach: it also needs monitoring, response and recovery.
+
+</details>
+
+**6.** Design three layers of protection for a laptop that holds customer data. Name the goal each layer protects.
+
+<details><summary>Show answer</summary>
+
+Example: disk encryption (confidentiality), signed updates and EDR (integrity), backup (availability). Other answers are fine if the link is clear.
+
+</details>
+
+**Score:** 5 or 6 correct, move on. 3 or 4, review the parts you missed. 0 to 2, read the lesson again tomorrow and retry.
+
 **Next:** [Lesson 2: Networking](02-networking.md)

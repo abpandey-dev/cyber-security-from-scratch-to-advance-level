@@ -73,4 +73,77 @@ Extend the Python example to read a file and count failures per IP with `collect
 
 </details>
 
+## Practice
+
+Finish the lesson first, then answer without looking back. Open each answer only after you have tried.
+
+### Easy
+
+**1.** Which SQL clause filters groups after counting: `WHERE` or `HAVING`?
+
+<details><summary>Show answer</summary>
+
+`HAVING`.
+
+</details>
+
+**2.** Which Python class is useful for counting failures per IP?
+
+<details><summary>Show answer</summary>
+
+`collections.Counter`.
+
+</details>
+
+### Medium
+
+**3.** Write SQL that finds IPs which failed against at least 5 different users.
+
+<details><summary>Show answer</summary>
+
+```sql
+SELECT src_ip, COUNT(DISTINCT username) AS users_tried
+FROM auth_events
+WHERE outcome = 'failure'
+GROUP BY src_ip
+HAVING COUNT(DISTINCT username) >= 5;
+```
+
+</details>
+
+**4.** The same log file was loaded twice. How does this affect a brute force rule?
+
+<details><summary>Show answer</summary>
+
+Counts double, which creates false positives. Remove duplicates with a reliable event ID or a full set of identifying fields.
+
+</details>
+
+### Hard
+
+**5.** `WHERE country <> 'IN'` does not return rows where country is NULL. Why does this matter?
+
+<details><summary>Show answer</summary>
+
+A comparison with NULL is unknown, so those rows disappear and an attack could be missed. Handle NULL directly and monitor how often it happens.
+
+</details>
+
+**6.** Write SQL that finds a user who logged in successfully within 10 minutes after a failure from the same IP. `ts` is in seconds.
+
+<details><summary>Show answer</summary>
+
+```sql
+SELECT DISTINCT s.username
+FROM auth_events s
+JOIN auth_events f
+  ON f.username = s.username AND f.src_ip = s.src_ip
+ AND f.ts < s.ts AND f.ts >= s.ts - 600
+WHERE s.outcome = 'success' AND f.outcome = 'failure';
+```
+
+</details>
+
+**Score:** 5 or 6 correct, move on. 3 or 4, review the parts you missed. 0 to 2, read the lesson again tomorrow and retry.
+
 **Next:** [Lesson 5: Cryptography](05-cryptography.md)

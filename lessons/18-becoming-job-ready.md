@@ -55,3 +55,63 @@ If you do not know, say so and explain how you would find out. Guessing with con
 ## Hands-on
 
 Pick one role today. Collect 10 job adverts for it, count the skills that repeat, and let that list decide what you study next.
+
+## Practice
+
+Finish the lesson first, then answer without looking back. Open each answer only after you have tried.
+
+### Easy
+
+**1.** What does STAR mean?
+
+<details><summary>Show answer</summary>
+
+Situation, task, action, result.
+
+</details>
+
+**2.** Is it acceptable to say "I do not know" in an interview?
+
+<details><summary>Show answer</summary>
+
+Yes, if you explain how you would find the answer.
+
+</details>
+
+### Medium
+
+**3.** Improve this bullet: "Worked on Python security project."
+
+<details><summary>Show answer</summary>
+
+Example: "Built four SQL login-attack detections in Python and verified them with seven automated tests." Use it only after you understand and extend the project.
+
+</details>
+
+**4.** A job asks for ten skills and you have six. Should you apply?
+
+<details><summary>Show answer</summary>
+
+Often yes, if you have the core skills. Show proof for the six and a plan for the most important gap.
+
+</details>
+
+### Hard
+
+**5.** Answer aloud in two minutes: "Tell me about a security project you built."
+
+<details><summary>Show answer</summary>
+
+Cover the problem, your design, one difficult decision, the result, a limit and what you would improve. Record yourself and remove unclear parts.
+
+</details>
+
+**6.** Create a 30-day plan for your chosen role.
+
+<details><summary>Show answer</summary>
+
+A strong plan has one project, a few focus lessons, weekly applications, interview practice and a result you can show each week.
+
+</details>
+
+**Score:** 5 or 6 correct, move on. 3 or 4, review the parts you missed. 0 to 2, read the lesson again tomorrow and retry.

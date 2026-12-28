@@ -70,4 +70,64 @@ Write a five-row risk register for an imaginary online shop. Include one third-p
 
 </details>
 
-**Next:** [Lesson 18: Becoming job-ready](18-becoming-job-ready.md)
+## Practice
+
+Finish the lesson first, then answer without looking back. Open each answer only after you have tried.
+
+### Easy
+
+**1.** Buying cyber insurance: which risk treatment is it?
+
+<details><summary>Show answer</summary>
+
+Transfer.
+
+</details>
+
+**2.** Which NIST CSF 2.0 function was added in version 2.0?
+
+<details><summary>Show answer</summary>
+
+Govern.
+
+</details>
+
+### Medium
+
+**3.** Policy, standard or procedure: "Passwords must have at least 15 characters"?
+
+<details><summary>Show answer</summary>
+
+A standard.
+
+</details>
+
+**4.** A vendor sends a SOC 2 report. Name three things to check.
+
+<details><summary>Show answer</summary>
+
+Scope, period covered, and exceptions. Also check whether it is Type I or II and what controls your company must run.
+
+</details>
+
+### Hard
+
+**5.** A manager wants to accept a high risk "forever". What do you recommend?
+
+<details><summary>Show answer</summary>
+
+Confirm that the manager has authority, record the impact and reason, add temporary controls, set an expiry date and review it when things change.
+
+</details>
+
+**6.** Write one risk statement for unpatched laptops using cause, event and impact.
+
+<details><summary>Show answer</summary>
+
+Example: "Because laptops miss updates, an attacker could use a known weakness to install ransomware, which could stop work and expose customer data."
+
+</details>
+
+**Score:** 5 or 6 correct, move on. 3 or 4, review the parts you missed. 0 to 2, read the lesson again tomorrow and retry.
+
+**Next:** [Lesson 19: Network design and attacks](19-network-design-and-attacks.md)

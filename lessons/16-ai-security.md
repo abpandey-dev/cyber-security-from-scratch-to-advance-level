@@ -67,4 +67,64 @@ Build [Project 6](../projects/06-llm-security-testing.md).
 
 </details>
 
+## Practice
+
+Finish the lesson first, then answer without looking back. Open each answer only after you have tried.
+
+### Easy
+
+**1.** What is LLM01 in the 2026 list?
+
+<details><summary>Show answer</summary>
+
+Prompt Injection.
+
+</details>
+
+**2.** Direct or indirect: hidden instructions in a web page that an AI reads?
+
+<details><summary>Show answer</summary>
+
+Indirect prompt injection.
+
+</details>
+
+### Medium
+
+**3.** An AI writes SQL and the app runs it directly. Name two controls.
+
+<details><summary>Show answer</summary>
+
+Use a read-only account with limited tables, validate or allow-list queries, set limits, and require approval for changes. Any two.
+
+</details>
+
+**4.** Why should a system prompt never contain a password?
+
+<details><summary>Show answer</summary>
+
+It may leak, and the model cannot protect it reliably. Keep secrets in code or a vault, outside the model.
+
+</details>
+
+### Hard
+
+**5.** A support bot can read orders, issue refunds and email anyone. Reduce its power without making it useless.
+
+<details><summary>Show answer</summary>
+
+Read only the logged-in user's orders, let it propose refunds with a limit and human approval, and send email only to the verified customer. Log every tool call.
+
+</details>
+
+**6.** Your attack test succeeds 3 times out of 20. After a fix, it succeeds 0 out of 20. Is the problem solved?
+
+<details><summary>Show answer</summary>
+
+Not proven. The sample is small and output varies. Run more and varied attacks, check that normal use still works, and keep the permission controls outside the model.
+
+</details>
+
+**Score:** 5 or 6 correct, move on. 3 or 4, review the parts you missed. 0 to 2, read the lesson again tomorrow and retry.
+
 **Next:** [Lesson 17: Governance, risk and compliance](17-governance-risk-compliance.md)

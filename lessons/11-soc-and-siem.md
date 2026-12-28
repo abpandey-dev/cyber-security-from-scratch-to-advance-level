@@ -68,4 +68,64 @@ Write triage notes for each alert produced by [Project 1](../projects/01-login-a
 
 </details>
 
+## Practice
+
+Finish the lesson first, then answer without looking back. Open each answer only after you have tried.
+
+### Easy
+
+**1.** What does SIEM stand for?
+
+<details><summary>Show answer</summary>
+
+Security Information and Event Management.
+
+</details>
+
+**2.** An alert fires for a planned, approved scan. Which alert result is it?
+
+<details><summary>Show answer</summary>
+
+A false positive for an attack. Some teams call it a "benign true positive", because the rule correctly saw the activity.
+
+</details>
+
+### Medium
+
+**3.** Name four facts to collect for a suspicious login alert.
+
+<details><summary>Show answer</summary>
+
+User, time, source IP and location, device, MFA result, and actions after login. Any four.
+
+</details>
+
+**4.** Log time is in UTC, but the user reports 10:00 in India. What UTC time do you search?
+
+<details><summary>Show answer</summary>
+
+04:30 UTC, because India is UTC+5:30.
+
+</details>
+
+### Hard
+
+**5.** You have three alerts: malware blocked on one laptop, an admin account logging in from a new country, and 20 failed logins on a test account. Which one first?
+
+<details><summary>Show answer</summary>
+
+Usually the admin login, because the possible impact is highest and it succeeded. Confirm quickly that the malware was fully blocked, then check the test account.
+
+</details>
+
+**6.** Write a short triage note: user `ravi` had 30 failures and then a success from a new IP. No activity followed for 10 minutes.
+
+<details><summary>Show answer</summary>
+
+Include evidence, assessment, unknowns and action. Example: "30 failures then success from a new IP. Possible compromise; user not yet confirmed. Ended sessions, asked the user through a known contact, reset credentials, and continuing to check mailbox and app activity."
+
+</details>
+
+**Score:** 5 or 6 correct, move on. 3 or 4, review the parts you missed. 0 to 2, read the lesson again tomorrow and retry.
+
 **Next:** [Lesson 12: Detection engineering and threat hunting](12-detection-engineering.md)

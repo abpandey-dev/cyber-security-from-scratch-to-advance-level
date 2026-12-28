@@ -72,4 +72,64 @@ Turn on MFA for your email and GitHub accounts. Then list the third-party apps c
 
 </details>
 
+## Practice
+
+Finish the lesson first, then answer without looking back. Open each answer only after you have tried.
+
+### Easy
+
+**1.** A password and a PIN: is that MFA?
+
+<details><summary>Show answer</summary>
+
+No. Both are something you know.
+
+</details>
+
+**2.** Which comes first: authentication or authorization?
+
+<details><summary>Show answer</summary>
+
+Authentication.
+
+</details>
+
+### Medium
+
+**3.** A user receives 40 push requests and approves one to stop them. What is the attack, and what helps?
+
+<details><summary>Show answer</summary>
+
+MFA fatigue. Use number matching or, better, passkeys, limit prompts and train users to report them.
+
+</details>
+
+**4.** Someone moves from Finance to Marketing. What should happen to their access?
+
+<details><summary>Show answer</summary>
+
+Remove Finance access and add Marketing access on the same day, then confirm with the managers.
+
+</details>
+
+### Hard
+
+**5.** A service account has admin rights, a password that never changes and no owner. Give a safe plan to fix it.
+
+<details><summary>Show answer</summary>
+
+Find where it is used, assign an owner, reduce rights in stages, replace the password with a managed or short-lived credential, block interactive login and monitor it. Test, because sudden removal may break services.
+
+</details>
+
+**6.** Design roles for a small shop with cashiers, a manager and an accountant. Which person should not be able to approve their own refund?
+
+<details><summary>Show answer</summary>
+
+Example: the cashier creates sales and refund requests, the manager approves refunds, the accountant reads reports. Nobody should approve a refund that they created.
+
+</details>
+
+**Score:** 5 or 6 correct, move on. 3 or 4, review the parts you missed. 0 to 2, read the lesson again tomorrow and retry.
+
 **Next:** [Lesson 7: How attacks work](07-how-attacks-work.md)

@@ -69,4 +69,64 @@ Complete [OverTheWire Bandit](https://overthewire.org/wargames/bandit/) levels 0
 
 </details>
 
+## Practice
+
+Finish the lesson first, then answer without looking back. Open each answer only after you have tried.
+
+### Easy
+
+**1.** What number represents `rw-r--r--`?
+
+<details><summary>Show answer</summary>
+
+644.
+
+</details>
+
+**2.** Which Windows event ID shows that a user account was created?
+
+<details><summary>Show answer</summary>
+
+4720.
+
+</details>
+
+### Medium
+
+**3.** Write a command that counts lines containing `Failed password` in `auth.log`.
+
+<details><summary>Show answer</summary>
+
+`grep -c "Failed password" auth.log`
+
+</details>
+
+**4.** A private SSH key has permission 644. What is wrong, and what should it be?
+
+<details><summary>Show answer</summary>
+
+Everyone on the system can read it. Use `chmod 600`.
+
+</details>
+
+### Hard
+
+**5.** You find an unknown cron job that downloads and runs a script every ten minutes. What do you do?
+
+<details><summary>Show answer</summary>
+
+Record it as evidence, check owner, creation time, script content, destination and process activity, then contain and escalate. Do not only delete it, because you would lose evidence and other access may remain.
+
+</details>
+
+**6.** Put these events in a story: 4625 x 50, 4624, 4672, 4720, 1102. What might have happened?
+
+<details><summary>Show answer</summary>
+
+Password guessing, a successful login, admin rights used, a new account created to stay in, then logs cleared to hide it. Confirm the account, host and times match.
+
+</details>
+
+**Score:** 5 or 6 correct, move on. 3 or 4, review the parts you missed. 0 to 2, read the lesson again tomorrow and retry.
+
 **Next:** [Lesson 4: Python and SQL for security](04-python-and-sql.md)

@@ -73,4 +73,64 @@ One letter changes, and the whole hash changes.
 
 </details>
 
+## Practice
+
+Finish the lesson first, then answer without looking back. Open each answer only after you have tried.
+
+### Easy
+
+**1.** Encoding, encryption or hashing: which one is Base64?
+
+<details><summary>Show answer</summary>
+
+Encoding.
+
+</details>
+
+**2.** Which key do you use to send a secret message to Priya with asymmetric encryption?
+
+<details><summary>Show answer</summary>
+
+Priya's public key. Only Priya's private key can open it.
+
+</details>
+
+### Medium
+
+**3.** Two users have the same password but different stored hashes. Why?
+
+<details><summary>Show answer</summary>
+
+Each password has a unique salt.
+
+</details>
+
+**4.** A downloaded file and its hash are on the same hacked website. Does a matching hash prove that the file is safe?
+
+<details><summary>Show answer</summary>
+
+No. The attacker could change both. Check a digital signature or a hash from a separate trusted source.
+
+</details>
+
+### Hard
+
+**5.** A developer encrypts passwords with AES and keeps the key on the same server. What is the problem, and what is better?
+
+<details><summary>Show answer</summary>
+
+An attacker who takes the server may get the key and every password. Use a salted slow password hash such as Argon2id.
+
+</details>
+
+**6.** Decode `cGFzc3dvcmQxMjM=` with Python. What does it teach you?
+
+<details><summary>Show answer</summary>
+
+`base64.b64decode("cGFzc3dvcmQxMjM=")` gives `password123`. Base64 hides nothing.
+
+</details>
+
+**Score:** 5 or 6 correct, move on. 3 or 4, review the parts you missed. 0 to 2, read the lesson again tomorrow and retry.
+
 **Next:** [Lesson 6: Identity and access](06-identity-and-access.md)

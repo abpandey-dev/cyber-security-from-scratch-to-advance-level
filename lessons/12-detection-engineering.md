@@ -83,4 +83,64 @@ Add a new detection to Project 1: a user who logs in successfully from two or mo
 
 </details>
 
+## Practice
+
+Finish the lesson first, then answer without looking back. Open each answer only after you have tried.
+
+### Easy
+
+**1.** What does precision tell you?
+
+<details><summary>Show answer</summary>
+
+How often an alert is correct.
+
+</details>
+
+**2.** Which comes first: writing the rule or checking that the logs exist?
+
+<details><summary>Show answer</summary>
+
+Checking that the logs exist.
+
+</details>
+
+### Medium
+
+**3.** There are 20 attacks. The rule raises 25 alerts and 15 are real. Calculate precision and recall.
+
+<details><summary>Show answer</summary>
+
+Precision 15/25 = 60%. Recall 15/20 = 75%.
+
+</details>
+
+**4.** Write a hunting hypothesis for stolen cloud keys.
+
+<details><summary>Show answer</summary>
+
+Example: "If a key was stolen, we may see it used from a new network or for actions it has never performed."
+
+</details>
+
+### Hard
+
+**5.** A rule creates 200 alerts a day, and 190 come from one backup server. What is a safe way to tune it?
+
+<details><summary>Show answer</summary>
+
+Confirm the behaviour, then exclude the exact combination of server, account and process, not the whole server. Record the reason, owner and review date, then test that an attack from that server is still detected.
+
+</details>
+
+**6.** Write five test cases for "10 failures in 10 minutes".
+
+<details><summary>Show answer</summary>
+
+Nine failures (no alert), ten failures (alert), ten failures over eleven minutes (no alert), duplicate events, and late or out-of-order events. NULL username or IP is also a strong test.
+
+</details>
+
+**Score:** 5 or 6 correct, move on. 3 or 4, review the parts you missed. 0 to 2, read the lesson again tomorrow and retry.
+
 **Next:** [Lesson 13: Incident response and forensics](13-incident-response.md)

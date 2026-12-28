@@ -74,4 +74,64 @@ Choose a public incident report from [CISA advisories](https://www.cisa.gov/news
 
 </details>
 
+## Practice
+
+Finish the lesson first, then answer without looking back. Open each answer only after you have tried.
+
+### Easy
+
+**1.** Is phishing for initial access a tactic or a technique?
+
+<details><summary>Show answer</summary>
+
+Phishing is a technique (T1566). Initial Access is the tactic.
+
+</details>
+
+**2.** Which malware spreads by itself: a worm or a trojan?
+
+<details><summary>Show answer</summary>
+
+A worm.
+
+</details>
+
+### Medium
+
+**3.** Put these in a common order: steal data, phishing email, move to another server, steal a password.
+
+<details><summary>Show answer</summary>
+
+Phishing email, steal a password, move to another server, steal data.
+
+</details>
+
+**4.** Which is harder for an attacker to change: an IP address or their way of moving between systems?
+
+<details><summary>Show answer</summary>
+
+Their behaviour. It is near the top of the Pyramid of Pain.
+
+</details>
+
+### Hard
+
+**5.** An infostealer ran on a laptop. The user changed the password on that same laptop. Why is this not enough?
+
+<details><summary>Show answer</summary>
+
+The malware may capture the new password, and stolen session cookies may still work. Use a clean device, end all sessions, rotate other secrets and rebuild the laptop.
+
+</details>
+
+**6.** For an attack using phishing, PowerShell and a scheduled task, name one log source and one prevention for each.
+
+<details><summary>Show answer</summary>
+
+Phishing: email logs, email filtering. PowerShell: script block logs, application control. Scheduled task: Windows task or process logs, fewer admin rights.
+
+</details>
+
+**Score:** 5 or 6 correct, move on. 3 or 4, review the parts you missed. 0 to 2, read the lesson again tomorrow and retry.
+
 **Next:** [Lesson 8: Web security](08-web-security.md)

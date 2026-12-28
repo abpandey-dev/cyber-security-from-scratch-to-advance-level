@@ -72,4 +72,64 @@ Find the policy (`p=`) and explain what it tells receiving servers to do. Then b
 
 </details>
 
+## Practice
+
+Finish the lesson first, then answer without looking back. Open each answer only after you have tried.
+
+### Easy
+
+**1.** Which one can block traffic: an IDS or an IPS?
+
+<details><summary>Show answer</summary>
+
+An IPS.
+
+</details>
+
+**2.** Where should a public web server normally sit?
+
+<details><summary>Show answer</summary>
+
+In a DMZ or a separate public zone, not in the database network.
+
+</details>
+
+### Medium
+
+**3.** A firewall must let the web server reach the database on port 3306 only. Describe the rule.
+
+<details><summary>Show answer</summary>
+
+Allow source web server, destination database server, TCP 3306. Deny other traffic by default and log it.
+
+</details>
+
+**4.** What does DMARC `p=none` do?
+
+<details><summary>Show answer</summary>
+
+It asks receivers to take no special action on failed messages, and allows reporting. It is a monitoring step, not strong protection.
+
+</details>
+
+### Hard
+
+**5.** Ransomware starts on one office laptop. Name four controls that could limit the damage.
+
+<details><summary>Show answer</summary>
+
+EDR, segmentation, no local admin rights and offline or unchangeable backups. MFA for admin access and application control are also good answers.
+
+</details>
+
+**6.** EDR reports that a word processor started PowerShell, which contacted the internet. What do you check, and what might you do?
+
+<details><summary>Show answer</summary>
+
+Check the document, command, destination, user and similar events. This is suspicious, so isolate the device if evidence supports it, keep evidence and search for the same file elsewhere.
+
+</details>
+
+**Score:** 5 or 6 correct, move on. 3 or 4, review the parts you missed. 0 to 2, read the lesson again tomorrow and retry.
+
 **Next:** [Lesson 11: SOC, SIEM and logs](11-soc-and-siem.md)

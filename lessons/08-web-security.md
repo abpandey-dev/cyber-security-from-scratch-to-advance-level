@@ -73,4 +73,64 @@ The site shows user input as code, so it runs in another person's browser.
 
 </details>
 
+## Practice
+
+Finish the lesson first, then answer without looking back. Open each answer only after you have tried.
+
+### Easy
+
+**1.** Which OWASP 2025 category covers changing an ID to see another user's data?
+
+<details><summary>Show answer</summary>
+
+A01, Broken Access Control.
+
+</details>
+
+**2.** What is the main fix for SQL injection?
+
+<details><summary>Show answer</summary>
+
+Parameterized queries.
+
+</details>
+
+### Medium
+
+**3.** A comment containing a script runs for every visitor. Which type of XSS is it?
+
+<details><summary>Show answer</summary>
+
+Stored XSS.
+
+</details>
+
+**4.** A developer blocks the word `script` to stop XSS. Why is that weak?
+
+<details><summary>Show answer</summary>
+
+There are many other ways to run code, such as event handlers. Encode output for its context and use safe framework features.
+
+</details>
+
+### Hard
+
+**5.** Find two problems: `query = "SELECT * FROM users WHERE id=" + request.args["id"]` and the result is returned without checking who is logged in.
+
+<details><summary>Show answer</summary>
+
+SQL injection, and missing authorization. `SELECT *` may also return more data than needed. Fixing only one problem leaves the other.
+
+</details>
+
+**6.** A site lets users enter a URL for a profile picture, and the server downloads it. What could go wrong, and how do you fix it?
+
+<details><summary>Show answer</summary>
+
+SSRF: the server could reach internal services or cloud metadata. Allow-list destinations, check the resolved address and redirects, block internal ranges, limit type and size, and restrict outgoing traffic.
+
+</details>
+
+**Score:** 5 or 6 correct, move on. 3 or 4, review the parts you missed. 0 to 2, read the lesson again tomorrow and retry.
+
 **Next:** [Lesson 9: Vulnerability management and penetration testing](09-vulnerability-and-pentesting.md)

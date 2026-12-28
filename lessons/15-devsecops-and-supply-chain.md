@@ -81,4 +81,64 @@ Build [Project 5](../projects/05-devsecops-pipeline.md).
 
 </details>
 
+## Practice
+
+Finish the lesson first, then answer without looking back. Open each answer only after you have tried.
+
+### Easy
+
+**1.** Which tool type finds passwords in code?
+
+<details><summary>Show answer</summary>
+
+A secret scanner.
+
+</details>
+
+**2.** What does the T in STRIDE mean?
+
+<details><summary>Show answer</summary>
+
+Tampering.
+
+</details>
+
+### Medium
+
+**3.** A secret was committed and then deleted in the next commit. Is it safe?
+
+<details><summary>Show answer</summary>
+
+No. It remains in the history. Revoke or rotate it.
+
+</details>
+
+**4.** Which scan can find a missing security header on a running site: SAST or DAST?
+
+<details><summary>Show answer</summary>
+
+DAST.
+
+</details>
+
+### Hard
+
+**5.** A pipeline has 800 old findings and the team ignores it. What do you change?
+
+<details><summary>Show answer</summary>
+
+Block only new serious findings, remove false positives, rank old findings by real risk, give them owners and dates, and track progress.
+
+</details>
+
+**6.** Use STRIDE to list one threat for each letter in a password reset feature.
+
+<details><summary>Show answer</summary>
+
+Example: S, reset for another user; T, change the reset email; R, no log of who reset; I, page reveals whether an account exists; D, flood a user with emails; E, reset an admin account.
+
+</details>
+
+**Score:** 5 or 6 correct, move on. 3 or 4, review the parts you missed. 0 to 2, read the lesson again tomorrow and retry.
+
 **Next:** [Lesson 16: AI security](16-ai-security.md)

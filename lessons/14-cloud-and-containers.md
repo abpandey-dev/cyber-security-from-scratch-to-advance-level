@@ -89,4 +89,72 @@ Do [Project 4](../projects/04-cloud-security-audit.md). [flaws.cloud](http://fla
 
 </details>
 
+## Practice
+
+Finish the lesson first, then answer without looking back. Open each answer only after you have tried.
+
+### Easy
+
+**1.** Who controls whether your storage bucket is public: you or the provider?
+
+<details><summary>Show answer</summary>
+
+You.
+
+</details>
+
+**2.** What does an explicit Deny do in AWS IAM?
+
+<details><summary>Show answer</summary>
+
+It overrides any Allow.
+
+</details>
+
+### Medium
+
+**3.** What is wrong with `"Action": "*", "Resource": "*"` for a reporting tool?
+
+<details><summary>Show answer</summary>
+
+It gives full access. Allow only the read actions and exact resources that the tool needs.
+
+</details>
+
+**4.** SSH is open to `0.0.0.0/0`. What does that mean, and what is safer?
+
+<details><summary>Show answer</summary>
+
+Any IPv4 address can try to connect. Use a session manager, VPN or a limited source range.
+
+</details>
+
+### Hard
+
+**5.** CloudTrail shows an access key creating a new admin user at 3 a.m. from an unknown IP. What are your first actions?
+
+<details><summary>Show answer</summary>
+
+Confirm whether it was approved, disable the key and new user, keep logs, review everything the key did, check for other keys or roles, find the leak and escalate.
+
+</details>
+
+**6.** Write an IAM statement that lets a tool upload objects only to `backups/daily/` in the bucket `company-data`.
+
+<details><summary>Show answer</summary>
+
+```json
+{
+  "Effect": "Allow",
+  "Action": "s3:PutObject",
+  "Resource": "arn:aws:s3:::company-data/backups/daily/*"
+}
+```
+
+This can also overwrite existing objects, so consider versioning or Object Lock.
+
+</details>
+
+**Score:** 5 or 6 correct, move on. 3 or 4, review the parts you missed. 0 to 2, read the lesson again tomorrow and retry.
+
 **Next:** [Lesson 15: DevSecOps and supply chain](15-devsecops-and-supply-chain.md)
