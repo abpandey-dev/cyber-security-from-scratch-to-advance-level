@@ -2,7 +2,7 @@
 
 A free, topic-wise path from zero knowledge to job-ready, with simple lessons, diagrams, practical projects and interview questions.
 
-**27 lessons | 162 practice questions | 7 projects | 66 interview questions**
+**27 lessons | 162 practice questions | 7 projects | 66 interview questions | 230 Security+ exam questions**
 
 Topics were checked against [five leading courses](COURSE-COMPARISON.md): Google, ISC2 CC, CompTIA Security+, SANS SEC401 and CEH.
 
@@ -72,6 +72,13 @@ flowchart LR
 | 7 | [Incident response capstone](projects/07-incident-response-capstone.md) | Advanced |
 
 Project 1 includes finished code. Projects 2 to 7 are step-by-step guides for you to build.
+
+## Security+ exam preparation
+
+- [Study guide](security-plus/README.md) for the current exam, V8 (SY0-801): an 8-week plan, all 27 objectives linked to lessons, and hands-on tasks.
+- [Mock tests](https://abpandey-dev.github.io/cyber-security-from-scratch-to-advance-level/mock-test/): two timed tests of 90 questions and 50 practice questions by topic.
+
+You do not need a certificate to work in security, but it can help a beginner get an interview.
 
 ## Interview preparation
 

@@ -8,7 +8,7 @@ There is no official world ranking of cybersecurity courses. These five were cho
 |---|---|---|
 | Google Cybersecurity Certificate | Complete beginners | [Coursera page](https://www.coursera.org/professional-certificates/google-cybersecurity) |
 | ISC2 Certified in Cybersecurity (CC) | A first certification | [Exam outline](https://www.isc2.org/certifications/cc/cc-certification-exam-outline) |
-| CompTIA Security+ (SY0-701) | Entry-level jobs | [CompTIA page](https://www.comptia.org/en-eu/certifications/security/v7/) |
+| CompTIA Security+ (SY0-701) | Entry-level jobs | [CompTIA page](https://www.comptia.org/en-eu/certifications/security/v7/). The newer V8 (SY0-801) is covered in our [exam guide](security-plus/README.md). |
 | SANS SEC401 / GSEC | Deep hands-on training | [SANS page](https://www.sans.org/cyber-security-courses/security-essentials) |
 | EC-Council CEH v13 | Ethical hacking | [CEH framework](https://www.eccouncil.org/cybersecurity-exchange/ethical-hacking/ceh-learning-framework/) |
 
